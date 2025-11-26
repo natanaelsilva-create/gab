@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resolução da Prova de Estatística - 9º Ano</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f9f9f9;
+        }
+        h1 {
+            color: #2c3e50;
+            text-align: center;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 10px;
+        }
+        h2 {
+            color: #2980b9;
+            border-left: 4px solid #3498db;
+            padding-left: 10px;
+            margin-top: 30px;
+        }
+        .question {
+            background-color: white;
+            border-radius: 8px;
+            padding: 15px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .data-set {
+            font-weight: bold;
+            background-color: #f1f8ff;
+            padding: 8px;
+            border-radius: 4px;
+            margin-bottom: 10px;
+        }
+        .calculation {
+            background-color: #f8f9fa;
+            padding: 10px;
+            border-radius: 4px;
+            margin: 10px 0;
+        }
+        .result {
+            font-weight: bold;
+            color: #27ae60;
+        }
+        .step {
+            margin-bottom: 5px;
+        }
+        .highlight {
+            background-color: #fffacd;
+            padding: 2px 4px;
+            border-radius: 3px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Resolução da Prova de Estatística - 9º Ano</h1>
+    <p>Média, Mediana e Moda - Resolução passo a passo</p>
+
+    <div class="question">
+        <h2>1. Idades dos Alunos</h2>
+        <div class="data-set">Dados: 14, 15, 14, 16, 15, 14, 15, 16, 15, 14</div>
+        
+        <div class="calculation">
+            <p class="step"><strong>Média:</strong></p>
+            <p class="step">Soma = 14 + 15 + 14 + 16 + 15 + 14 + 15 + 16 + 15 + 14 = 148</p>
+            <p class="step">Quantidade de elementos = 10</p>
+            <p class="step">Média = 148 ÷ 10 = <span class="highlight">14,8</span></p>
+            <p class="result">Média: 14,8</p>
+        </div>
+        
+        <div class="calculation">
+            <p class="step"><strong>Mediana:</strong></p>
+            <p class="step">Dados ordenados: 14, 14, 14, 14, 14, 15, 15, 15, 15, 16</p>
+            <p class="step">Quantidade par (10 elementos) → mediana = média dos dois valores centrais</p>
+            <p class="step">Posições centrais: 5ª e 6ª → 14 e 15</p>
+            <p class="step">Mediana = (14 + 15) ÷ 2 = <span class="highlight">14,5</span></p>
+            <p class="result">Mediana: 14,5</p>
+        </div>
+        
+        <div class="calculation">
+            <p class="step"><strong>Moda:</strong></p>
+            <p class="step">Frequências: 14 (5 vezes), 15 (4 vezes), 16 (1 vez)</p>
+            <p class="step">Valor mais frequente: <span class="highlight">14</span></p>
+            <p class="result">Moda: 14</p>
+        </div>
+    </div>
+
+    <div class="question">
+        <h2>2. Notas de Matemática</h2>
+        <div class="data-set">Dados: 7, 8, 6, 9, 5, 7, 8</div>
+        
+        <div class="calculation">
+            <p class="step"><strong>Média:</strong></p>
+            <p class="step">Soma = 7 + 8 + 6 + 9 + 5 + 7 + 8 = 50</p>
+            <p class="step">Quantidade de elementos = 7</p>
+            <p class="step">Média = 50 ÷ 7 ≈ <span class="highlight">7,14</span></p>
+            <p class="result">Média: 7,14</p>
+        </div>
+        
+        <div class="calculation">
+            <p class="step"><strong>Mediana:</strong></p>
+            <p class="step">Dados ordenados: 5, 6, 7, 7, 8, 8, 9</p>
+            <p class="step">Quantidade ímpar (7 elementos) → mediana = valor central</p>
+            <p class="step">Posição central: 4ª → <span class="highlight">7</span></p>
+            <p class="result">Mediana: 7</p>
+        </div>
+        
+        <div class="calculation">
+            <p class="step"><strong>Moda:</strong></p>
+            <p class="step">Frequências: 5 (1 vez), 6 (1 vez), 7 (2 vezes), 8 (2 vezes), 9 (1 vez)</p>
+            <p class="step">Valores mais frequentes: <span class="highlight">7 e 8</span> (bimodal)</p>
+            <p class="result">Moda: 7 e 8</p>
+        </div>
+    </div>
+
+    <div class="question">
+        <h2>3. Número de Irmãos</h2>
+        <div class="data-set">Dados: 0, 1, 2, 1, 3, 1, 2, 1, 0, 4</div>
+        
+        <div class="calculation">
+            <p class="step"><strong>Média:</strong></p>
+            <p class="step">Soma = 0 + 1 + 2 + 1 + 3 + 1 + 2 + 1 + 0 + 4 = 15</p>
+            <p class="step">Quantidade de elementos = 10</p>
+            <p class="step">Média = 15 ÷ 10 = <span class="highlight">1,5</span></p>
+            <p class="result">Média: 1,5</p>
+        </div>
+        
+        <div class="calculation">
+            <p class="step"><strong>Mediana:</strong></p>
+            <p class="step">Dados ordenados: 0, 0, 1, 1, 1, 1, 2, 2, 3, 4</p>
+            <p class="step">Quantidade par (10 elementos) → mediana = média dos dois valores centrais</p>
+            <p class="step">Posições centrais: 5ª e 6ª → 1 e 1</p>
+            <p class="step">Mediana = (1 + 1) ÷ 2 = <span class="highlight">1</span></p>
+            <p class="result">Mediana: 1</p>
+        </div>
+        
+        <div class="calculation">
+            <p class="step"><strong>Moda:</strong></p>
+            <p class="step">Frequências: 0 (2 vezes), 1 (4 vezes), 2 (2 vezes), 3 (1 vez), 4 (1 vez)</p>
+            <p class="step">Valor mais frequente: <span class="highlight">1</span></p>
+            <p class="result">Moda: 1</p>
+        </div>
+    </div>
+
+    <div class="question">
+        <h2>4. Salários Mensais</h2>
+        <div class="data-set">Dados: 1200, 1500, 1300, 1200, 1800, 1200, 2000</div>
+        
+        <div class="calculation">
+            <p class="step"><strong>Média:</strong></p>
+            <p class="step">Soma = 1200 + 1500 + 1300 + 1200 + 1800 + 1200 + 2000 = 10200</p>
+            <p class="step">Quantidade de elementos = 7</p>
+            <p class="step">Média = 10200 ÷ 7 ≈ <span class="highlight">1457,14</span></p>
+            <p class="result">Média: 1457,14</p>
+        </div>
+        
+        <div class="calculation">
+            <p class="step"><strong>Mediana:</strong></p>
+            <p class="step">Dados ordenados: 1200, 1200, 1200, 1300, 1500, 1800, 2000</p>
+            <p class="step">Quantidade ímpar (7 elementos) → mediana = valor central</p>
+            <p class="step">Posição central: 4ª → <span class="highlight">1300</span></p>
+            <p class="result">Mediana: 1300</p>
+        </div>
+        
+        <div class="calculation">
+            <p class="step"><strong>Moda:</strong></p>
+            <p class="step">Frequências: 1200 (3 vezes), 1300 (1 vez), 1500 (1 vez), 1800 (1 vez), 2000 (1 vez)</p>
+            <p class="step">Valor mais frequente: <span class="highlight">1200</span></p>
+            <p class="result">Moda: 1200</p>
+        </div>
+    </div>
+
+    <div class="question">
+        <h2>5. Alturas (cm)</h2>
+        <div class="data-set">Dados: 160, 165, 170, 155, 160, 175, 160, 165</div>
+        
+        <div class="calculation">
+            <p class="step"><strong>Média:</strong></p>
+            <p class="step">Soma = 160 + 165 + 170 + 155 + 160 + 175 + 160 + 165 = 1310</p>
+            <p class="step">Quantidade de elementos = 8</p>
+            <p class="step">Média = 1310 ÷ 8 = <span class="highlight">163,75</span></p>
+            <p class="result">Média: 163,75</p>
+        </div>
+        
+        <div class="calculation">
+            <p class="step"><strong>Mediana:</strong></p>
+            <p class="step">Dados ordenados: 155, 160, 160, 160, 165, 165, 170, 175</p>
+            <p class="step">Quantidade par (8 elementos) → mediana = média dos dois valores centrais</p>
+            <p class="step">Posições centrais: 4ª e 5ª → 160 e 165</p>
+            <p class="step">Mediana = (160 + 165) ÷ 2 = <span class="highlight">162,5</span></p>
+            <p class="result">Mediana: 162,5</p>
+        </div>
+        
+        <div class="calculation">
+            <p class="step"><strong>Moda:</strong></p>
+            <p class="step">Frequências: 155 (1 vez), 160 (3 vezes), 165 (2 vezes), 170 (1 vez), 175 (1 vez)</p>
+            <p class="step">Valor mais frequente: <span class="highlight">160</span></p>
+            <p class="result">Moda: 160</p>
+        </div>
+    </div>
+
+    <div class="question">
+        <h2>6. Notas da Prova</h2>
+        <div class="data-set">Dados: 6, 7, 8, 5, 9, 7, 6, 8, 7, 10</div>
+        
+        <div class="calculation">
+            <p class="step"><strong>Média:</strong></p>
+            <p class="step">Soma = 6 + 7 + 8 + 5 + 9 + 7 + 6 + 8 + 7 + 10 = 73</p>
+            <p class="step">Quantidade de elementos = 10</p>
+            <p class="step">Média = 73 ÷ 10 = <span class="highlight">7,3</span></p>
+            <p class="result">Média: 7,3</p>
+        </div>
+        
+        <div class="calculation">
+            <p class="step"><strong>Mediana:</strong></p>
+            <p class="step">Dados ordenados: 5, 6, 6, 7, 7, 7, 8, 8, 9, 10</p>
+            <p class="step">Quantidade par (10 elementos) → mediana = média dos dois valores centrais</p>
+            <p class="step">Posições centrais: 5ª e 6ª → 7 e 7</p>
+            <p class="step">Mediana = (7 + 7) ÷ 2 = <span class="highlight">7</span></p>
+            <p class="result">Mediana: 7</p>
+        </div>
+        
+        <div class="calculation">
+            <p class="step"><strong>Moda:</strong></p>
+            <p class="step">Frequências: 5 (1 vez), 6 (2 vezes), 7 (3 vezes), 8 (2 vezes), 9 (1 vez), 10 (1 vez)</p>
+            <p class="step">Valor mais frequente: <span class="highlight">7</span></p>
+            <p class="result">Moda: 7</p>
+        </div>
+    </div>
+
+    <div class="question">
+        <h2>7. Livros Lidos</h2>
+        <div class="data-set">Dados: 2, 3, 1, 4, 2, 5, 2, 3, 1, 2</div>
+        
+        <div class="calculation">
+            <p class="step"><strong>Média:</strong></p>
+            <p class="step">Soma = 2 + 3 + 1 + 4 + 2 + 5 + 2 + 3 + 1 + 2 = 25</p>
+            <p class="step">Quantidade de elementos = 10</p>
+            <p class="step">Média = 25 ÷ 10 = <span class="highlight">2,5</span></p>
+            <p class="result">Média: 2,5</p>
+        </div>
+        
+        <div class="calculation">
+            <p class="step"><strong>Mediana:</strong></p>
+            <p class="step">Dados ordenados: 1, 1, 2, 2, 2, 2, 3, 3, 4, 5</p>
+            <p class="step">Quantidade par (10 elementos) → mediana = média dos dois valores centrais</p>
+            <p class="step">Posições centrais: 5ª e 6ª → 2 e 2</p>
+            <p class="step">Mediana = (2 + 2) ÷ 2 = <span class="highlight">2</span></p>
+            <p class="result">Mediana: 2</p>
+        </div>
+        
+        <div class="calculation">
+            <p class="step"><strong>Moda:</strong></p>
+            <p class="step">Frequências: 1 (2 vezes), 2 (4 vezes), 3 (2 vezes), 4 (1 vez), 5 (1 vez)</p>
+            <p class="step">Valor mais frequente: <span class="highlight">2</span></p>
+            <p class="result">Moda: 2</p>
+        </div>
+    </div>
+
+    <div class="question">
+        <h2>8. Temperaturas (°C)</h2>
+        <div class="data-set">Dados: 28, 30, 32, 29, 31, 30, 33</div>
+        
+        <div class="calculation">
+            <p class="step"><strong>Média:</strong></p>
+            <p class="step">Soma = 28 + 30 + 32 + 29 + 31 + 30 + 33 = 213</p>
+            <p class="step">Quantidade de elementos = 7</p>
+            <p class="step">Média = 213 ÷ 7 ≈ <span class="highlight">30,43</span></p>
+            <p class="result">Média: 30,43</p>
+        </div>
+        
+        <div class="calculation">
+            <p class="step"><strong>Mediana:</strong></p>
+            <p class="step">Dados ordenados: 28, 29, 30, 30, 31, 32, 33</p>
+            <p class="step">Quantidade ímpar (7 elementos) → mediana = valor central</p>
+            <p class="step">Posição central: 4ª → <span class="highlight">30</span></p>
+            <p class="result">Mediana: 30</p>
+        </div>
+        
+        <div class="calculation">
+            <p class="step"><strong>Moda:</strong></p>
+            <p class="step">Frequências: 28 (1 vez), 29 (1 vez), 30 (2 vezes), 31 (1 vez), 32 (1 vez), 33 (1 vez)</p>
+            <p class="step">Valor mais frequente: <span class="highlight">30</span></p>
+            <p class="result">Moda: 30</p>
+        </div>
+    </div>
+
+    <div class="question">
+        <h2>9. Tempo de Deslocamento</h2>
+        <div class="data-set">Dados: 15, 20, 25, 10, 30, 15, 20, 15, 25, 10</div>
+        
+        <div class="calculation">
+            <p class="step"><strong>Média:</strong></p>
+            <p class="step">Soma = 15 + 20 + 25 + 10 + 30 + 15 + 20 + 15 + 25 + 10 = 185</p>
+            <p class="step">Quantidade de elementos = 10</p>
+            <p class="step">Média = 185 ÷ 10 = <span class="highlight">18,5</span></p>
+            <p class="result">Média: 18,5</p>
+        </div>
+        
+        <div class="calculation">
+            <p class="step"><strong>Mediana:</strong></p>
+            <p class="step">Dados ordenados: 10, 10, 15, 15, 15, 20, 20, 25, 25, 30</p>
+            <p class="step">Quantidade par (10 elementos) → mediana = média dos dois valores centrais</p>
+            <p class="step">Posições centrais: 5ª e 6ª → 15 e 20</p>
+            <p class="step">Mediana = (15 + 20) ÷ 2 = <span class="highlight">17,5</span></p>
+            <p class="result">Mediana: 17,5</p>
+        </div>
+        
+        <div class="calculation">
+            <p class="step"><strong>Moda:</strong></p>
+            <p class="step">Frequências: 10 (2 vezes), 15 (3 vezes), 20 (2 vezes), 25 (2 vezes), 30 (1 vez)</p>
+            <p class="step">Valor mais frequente: <span class="highlight">15</span></p>
+            <p class="result">Moda: 15</p>
+        </div>
+    </div>
+
+    <div class="question">
+        <h2>10. Idades Familiares</h2>
+        <div class="data-set">Dados: 8, 10, 12, 35, 38, 40, 42</div>
+        
+        <div class="calculation">
+            <p class="step"><strong>Média:</strong></p>
+            <p class="step">Soma = 8 + 10 + 12 + 35 + 38 + 40 + 42 = 185</p>
+            <p class="step">Quantidade de elementos = 7</p>
+            <p class="step">Média = 185 ÷ 7 ≈ <span class="highlight">26,43</span></p>
+            <p class="result">Média: 26,43</p>
+        </div>
+        
+        <div class="calculation">
+            <p class="step"><strong>Mediana:</strong></p>
+            <p class="step">Dados ordenados: 8, 10, 12, 35, 38, 40, 42</p>
+            <p class="step">Quantidade ímpar (7 elementos) → mediana = valor central</p>
+            <p class="step">Posição central: 4ª → <span class="highlight">35</span></p>
+            <p class="result">Mediana: 35</p>
+        </div>
+        
+        <div class="calculation">
+            <p class="step"><strong>Moda:</strong></p>
+            <p class="step">Frequências: 8 (1 vez), 10 (1 vez), 12 (1 vez), 35 (1 vez), 38 (1 vez), 40 (1 vez), 42 (1 vez)</p>
+            <p class="step">Todos os valores aparecem uma única vez → <span class="highlight">não há moda</span> (amodal)</p>
+            <p class="result">Moda: Não há</p>
+        </div>
+    </div>
+
+    <div style="margin-top: 30px; padding: 15px; background-color: #e8f4fd; border-radius: 8px;">
+        <h3 style="color: #2980b9; margin-top: 0;">Resumo das Medidas Estatísticas</h3>
+        <p>Nesta prova, calculamos três medidas estatísticas importantes:</p>
+        <ul>
+            <li><strong>Média:</strong> Soma de todos os valores dividida pela quantidade de elementos</li>
+            <li><strong>Mediana:</strong> Valor central quando os dados estão ordenados</li>
+            <li><strong>Moda:</strong> Valor que aparece com maior frequência</li>
+        </ul>
+        <p>Observe que em alguns casos pode haver mais de uma moda (bimodal) ou nenhuma moda (amodal).</p>
+    </div>
+</body>
+</html>
